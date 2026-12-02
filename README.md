@@ -1,14 +1,14 @@
-Healthcare Predictive ML Tool Using Standard UCI Healthcare Datasets
+# Healthcare Predictive ML Tool Using Standard UCI Healthcare Datasets
 
-Project Overview
+## Project Overview
 
 This project focuses on implementing a Machine Learning-based predictive tool using standard healthcare datasets obtained from the UCI Machine Learning Repository.
 
-The primary objective is to develop and evaluate predictive models for healthcare-related data using established Machine Learning algorithms and standard performance evaluation metrics.
+The main objective is to develop and evaluate predictive models for healthcare-related data using established Machine Learning algorithms and standard performance evaluation metrics.
 
 The project explores different classification algorithms, compares their performance, and identifies the best-performing model based on experimental evaluation.
 
- Objectives
+## Objectives
 
 - Implement a predictive tool using standard UCI healthcare datasets.
 - Perform data inspection and preprocessing.
@@ -17,27 +17,26 @@ The project explores different classification algorithms, compares their perform
 - Identify the best-performing model.
 - Present predictive results through a web-based interface.
 
- Machine Learning Algorithms
+## Machine Learning Algorithms
 
-The following algorithms are explored:
+The following classification algorithms are implemented:
 
 - Logistic Regression
 - Decision Tree Classifier
 - Random Forest Classifier
 
- Technologies Used
+## Technologies Used
 
 - Python
-- Machine Learning
 - Pandas
 - NumPy
 - Scikit-learn
 - Matplotlib
 - Seaborn
+- Machine Learning
 - UCI Machine Learning Repository
-- Web Technologies (based on the implemented website)
 
- Project Workflow
+## Project Workflow
 
 1. Dataset collection from standard UCI healthcare datasets.
 2. Data inspection and understanding.
@@ -48,9 +47,9 @@ The following algorithms are explored:
 7. Selection of the best-performing model.
 8. Integration with a web-based predictive tool.
 
- Model Evaluation Metrics
+## Model Evaluation Metrics
 
-The models are evaluated using standard performance metrics, including:
+The models are evaluated using the following performance metrics:
 
 - Accuracy
 - Precision
@@ -60,42 +59,47 @@ The models are evaluated using standard performance metrics, including:
 
 These metrics help assess and compare the predictive performance of the implemented algorithms.
 
-Project Structure
+## Project Structure
 
 ```text
 Healthcare-Predictive-ML-Tool/
 │
-├── research-paper/
-│   └── ML-Research-Paper.pdf
+├── ML RESEARCH PAPER.pdf
+├── README.md
 │
-├── dataset/
+├── app.py
+├── download_dataset.py
+├── inspect_dataset.py
+├── prepare_dataset.py
+├── train_models.py
+├── draw_graphs.py
 │
-├── src/
+├── models/
+│   ├── best_model.joblib
+│   ├── logistic_regression.joblib
+│   ├── decision_tree.joblib
+│   └── random_forest.joblib
 │
 ├── evaluation/
 │
-├── visualizations/
+├── confusion_matrices/
 │
-├── website-demo/
-│
-└── README.md
+└── datasets/
 ```
 
- Website Demonstration
+## Project Outcomes
 
-A demonstration video of the working healthcare predictive tool will be included in the repository.
+The project demonstrates the application of Machine Learning techniques to healthcare prediction. It includes the implementation of multiple classification algorithms, model evaluation, performance comparison, and a web-based predictive tool.
 
- Project Outcomes
+The evaluation results and confusion matrices are included in the repository for reference.
 
-The project aims to demonstrate the application of Machine Learning techniques in healthcare prediction, compare multiple classification algorithms, and provide an accessible predictive tool through a web-based interface.
+## Author
 
- Author
-
-B S Vanisha Babu
+**B S Vanisha Babu**
 
 B.Tech – Computer Science and Engineering  
 Specialization: Artificial Intelligence and Machine Learning
 
 ---
 
-*This repository contains the implementation, evaluation, and documentation associated with the research project.*
+*This repository contains the implementation, trained models, evaluation results, datasets, and documentation associated with the research project.*
